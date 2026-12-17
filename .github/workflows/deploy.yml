@@ -42,7 +42,7 @@ jobs:
           region: ${{ env.AWS_REGION }}
           application_name: ${{ env.EB_APP_NAME }}
           environment_name: ${{ env.EB_ENV_NAME }}
-          version_label: ${{ github.sha }}
+          version_label: ${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
           deployment_package: deploy.zip
           wait_for_deployment: true
           use_existing_version_if_available: true
