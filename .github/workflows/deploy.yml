@@ -44,5 +44,5 @@ jobs:
           environment_name: ${{ env.EB_ENV_NAME }}
           version_label: ${{ github.sha }}
           deployment_package: deploy.zip
-          wait_for_environment: true
+          wait_for_deployment: true
           use_existing_version_if_available: true
