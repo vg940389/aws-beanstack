@@ -1,9 +1,9 @@
 from flask import Flask
 
-    return "Hello from 74cudwfj Elastic Beanstalk CI-CD verification-202612171012502996"
+# Elastic Beanstalk looks for a WSGI callable named `application` by default.
 application = Flask(__name__)
 
-    return "Hello from 74cudwfj Elastic Beanstalk CI-CD verification-202612171012502996"
+GREETING = "Hello from 74cudwfj Elastic Beanstalk CI-CD verification-202612171012502996"
 
 
 @application.route("/")
